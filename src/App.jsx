@@ -211,10 +211,10 @@ export default function App() {
         <header className="header">
           <div className="header-top">
             <Baby size={22} className="header-icon" />
-            <span className="header-tag">우리 아기 준비 다이어리</span>
+            <span className="header-tag">안뉴 바보 다이어리</span>
           </div>
           <h1 className="header-title">
-            {state.babyName ? `${state.babyName} 맞이 준비` : "애기두리 맞이 준비"}
+            {state.babyName ? `${state.babyName} 맞이 준비` : "안뉴의 저녁식사 준비"}
           </h1>
 
           <div className="dday-row">
